@@ -1,6 +1,11 @@
 {
   "qiita": [
     {
+      "link": "https://qiita.com/hmatsu47/items/e23226d87650d5c7b0fe",
+      "title": "HeatWave on AWS のプロダクト利用に至らず挫折した話",
+      "published": "2026-12-25T07:09:29+09:00"
+    },
+    {
       "link": "https://qiita.com/hmatsu47/items/a42c0fd63734ac15a67f",
       "title": "気がついたら無料の DMARC レポート（rua）可視化 SaaS が霧散していたので AI で作って可視化した件",
       "published": "2026-12-21T00:24:34+09:00"
@@ -9,11 +14,6 @@
       "link": "https://qiita.com/hmatsu47/items/2d81d0e5be81c6e3f693",
       "title": "「MyNA（日本 MySQL ユーザ会）望年 LT 大会 2025 ＠新宿」（12/19）LT 登壇、そしてまとめ",
       "published": "2025-12-25T07:04:41+09:00"
-    },
-    {
-      "link": "https://qiita.com/hmatsu47/items/d3601a1f864bfa88eefd",
-      "title": "「俺の忘年会 2025」（12/17）で今年の地元 LT 締め登壇",
-      "published": "2025-12-24T07:03:52+09:00"
     }
   ],
   "zenn": [
