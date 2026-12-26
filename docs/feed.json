@@ -59,6 +59,11 @@
   ],
   "docswell": [
     {
+      "link": "https://www.docswell.com/s/hmatsu47/ZQ2YDR-aurora-mysql-cluster-group-jawsug-yokohama?ref=rss",
+      "title": "[スライド] Aurora MySQL のデータベースクラスターグループ機能プレビューリリースで思ったことなど",
+      "published": "Sat, 26 Dec 26 18:39:00 +0900"
+    },
+    {
       "link": "https://www.docswell.com/s/hmatsu47/KL3W36-hibiya-tech-pentest?ref=rss",
       "title": "[スライド] AWS Continuum for penetration testing で指摘された脆弱性にどこまで対応するか悩んだ件",
       "published": "Tue, 22 Dec 26 13:11:00 +0900"
@@ -112,11 +117,6 @@
       "link": "https://www.docswell.com/s/hmatsu47/5WRX9Q-orestudy-nagoya-castle?ref=rss",
       "title": "[スライド] 名古屋城とデータセンター",
       "published": "Wed, 29 Apr 26 22:29:00 +0900"
-    },
-    {
-      "link": "https://www.docswell.com/s/hmatsu47/KJWLGE-hamamatsu-ipv6?ref=rss",
-      "title": "[スライド] IPv6 に関する話",
-      "published": "Tue, 17 Mar 26 23:30:00 +0900"
     }
   ]
 }
