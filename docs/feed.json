@@ -59,6 +59,11 @@
   ],
   "docswell": [
     {
+      "link": "https://www.docswell.com/s/hmatsu47/K6NWXM-2026-12-27-104119?ref=rss",
+      "title": "[スライド] 今年 1 年 DB の話を封印したら登壇ネタ迷子になった話",
+      "published": "Sun, 27 Dec 26 10:41:00 +0900"
+    },
+    {
       "link": "https://www.docswell.com/s/hmatsu47/ZQ2YDR-aurora-mysql-cluster-group-jawsug-yokohama?ref=rss",
       "title": "[スライド] Aurora MySQL のデータベースクラスターグループ機能プレビューリリースで思ったことなど",
       "published": "Sat, 26 Dec 26 18:39:00 +0900"
@@ -112,11 +117,6 @@
       "link": "https://www.docswell.com/s/hmatsu47/KGNG9L-2026-05-19-133105?ref=rss",
       "title": "[スライド] 【再演】IPv6 VPC の実装パターンをいくつか",
       "published": "Thu, 21 May 26 12:00:00 +0900"
-    },
-    {
-      "link": "https://www.docswell.com/s/hmatsu47/5WRX9Q-orestudy-nagoya-castle?ref=rss",
-      "title": "[スライド] 名古屋城とデータセンター",
-      "published": "Wed, 29 Apr 26 22:29:00 +0900"
     }
   ]
 }
